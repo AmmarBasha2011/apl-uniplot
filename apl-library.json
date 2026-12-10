@@ -3,7 +3,7 @@
  "package": "uniplot",
  "version": "1.0.0",
  "title": "مكتبة uniplot للغة APL",
- "description": "مكتبة uniplot للغة APL. كلمات عربية للغة APL تلف حزمة uniplot.",
+ "description": "رسم بياني سريع في الطرفية بمحارف يونيكود بأسماء عربية: المحاور والسلاسل.",
  "entry": "uniplot_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
